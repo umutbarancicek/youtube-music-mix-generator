@@ -1,0 +1,7 @@
+browser.json
+oauth.json
+state.json
+*.log
+venv/
+__pycache__/
+silent_runner.vbs

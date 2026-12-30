@@ -1,0 +1,55 @@
+{
+  "interval_days": 3,
+  "max_tracks_per_artist": 2,
+  "max_history_memory": 300,
+  "seeds_per_playlist": 10,
+  "feedback_playlist": "AI Sağ Olsun",
+  "source_playlists": [
+    "Pl1",
+    "TR list",
+    "AI Sağ Olsun",
+    "TROLLL PİYASA"
+  ],
+  "target_playlists": [
+    {
+      "key": "yabanci",
+      "name": "✦ Keşif - Yabancı",
+      "sources": [
+        "Pl1",
+        "AI Sağ Olsun"
+      ],
+      "size": 30,
+      "filter_mode": "foreign_only"
+    },
+    {
+      "key": "yerli",
+      "name": "✦ Keşif - Yerli",
+      "sources": [
+        "TR list",
+        "AI Sağ Olsun"
+      ],
+      "size": 30,
+      "filter_mode": "turkish_only"
+    },
+    {
+      "key": "mix",
+      "name": "✦ Keşif - Mix",
+      "sources": [
+        "Pl1",
+        "TR list",
+        "AI Sağ Olsun"
+      ],
+      "size": 30,
+      "filter_mode": "mixed"
+    },
+    {
+      "key": "troll",
+      "name": "AI - TROLL MİX",
+      "sources": [
+        "TROLLL PİYASA"
+      ],
+      "size": 30,
+      "filter_mode": "source_only"
+    }
+  ]
+}
